@@ -1,5 +1,7 @@
 # Technical wiki
 
+## Introduction
+
 CityBuilderEngine is writen in C++. It uses some C++14 features and is built on top of the Qt framework (from version 5.6). The whole application is designed as a server/client architecture.
 
 The *server* part contains the game **engine**. This game engine is the heart of the game: it runs a map through time to make elements evolve within. This game engine has no consideration about graphical view or layout. It only knows about map "logic", using it's own coordinate system to locate elements.
@@ -15,3 +17,12 @@ Engine -- Viewer
 ```
 
 When the application is launched, only the ui is working. When the user starts a party (begining a new one, or loading a saved party), it will create an engine instance that will run in a different thread. A viewer is also instanciated and linked to the engine so it can read the map *logical representation* and render a *graphical representation*. Then, when the user trigger an action in the viewer, or into the menus and panels, the ui will send the message to the engine.
+
+## Summary
+
+- Engine
+    - [[The map, the elements and the coordinate system|technical-engine-map]]
+    - [[The processor and the process cycles|technical-engine-processor]]
+    - [[The events|technical-engine-events]]
+- Viewer
+- UI
