@@ -6,5 +6,5 @@ City Builder Engine is writen in C++ (C++14) and uses the Qt framework (5.6).
 
 **/!\ WARNING:** The project is far from being playable for now. It is under development. You are welcome to participate.
 
-- [[Access user Wiki|user/home]]
-- [[Access developper Wiki|technical/home]]
+- [[Access user Wiki|user-home]]
+- [[Access developper Wiki|technical-home]]
