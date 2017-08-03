@@ -20,6 +20,7 @@ When the application is launched, only the ui is working. When the user starts a
 
 ## Summary
 
+- [[Environment setup|technical-installation]]
 - Engine
     - [[The map, the elements and the coordinate system|technical-engine-map]]
     - [[The processor and the process cycles|technical-engine-processor]]
