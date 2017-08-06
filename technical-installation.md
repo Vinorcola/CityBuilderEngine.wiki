@@ -21,7 +21,7 @@ Very easy: `apt install libyaml-cpp-dev` and that's it (yay!)
 [[https://github.com/Vinorcola/CityBuilderEngine/blob/master/assets/img/doc/yaml-cpp-windows-project-config.png|alt=Select build]]
 5. Compile the project (*Ctrl + B*)
 6. While the build is running, copy the `include\yaml-cpp` folder from the extracted archive into the `vendor/include` directory of the **CityBuilderEngine**.
-7. Once the build is done, copy the `libyaml-cpp.a` file generated into the complie directory into the `vendor/yaml-cpp` directory (create it if not exists).
+7. Once the build is done, copy the `libyaml-cpp.a` file generated into the compile directory into the `vendor/yaml-cpp` directory (create it if not exists).
 
 You should have the following file structure in the `vendor` directory:
 
