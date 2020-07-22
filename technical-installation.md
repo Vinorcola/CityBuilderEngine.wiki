@@ -10,7 +10,7 @@ Download and install Qt & QtCreator from https://qt.io.
 
 ### Linux (Debian based)
 
-Very easy: `apt install libyaml-cpp-dev` and that's it (yay!)
+Very easy: `apt install pkg-config libyaml-cpp-dev` and that's it (yay!)
 
 ### Windows
 
