@@ -5,6 +5,7 @@
 ## SG file reader
 
 * [Download (Sourceforge)](https://sourceforge.net/projects/opencaesar3/files/sgreader/)
+* [Github](https://github.com/bvschaik/citybuilding-tools)
 
 ## CaesarIA Game
 
