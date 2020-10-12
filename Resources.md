@@ -1,3 +1,7 @@
+## Forum link
+
+* [Topic about PAK, SG* files, etc.](https://zenhax.com/viewtopic.php?t=657)
+
 ## SG file reader
 
 * [Download (Sourceforge)](https://sourceforge.net/projects/opencaesar3/files/sgreader/)
