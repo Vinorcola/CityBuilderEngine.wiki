@@ -18,7 +18,7 @@ Very easy: `apt install pkg-config libyaml-cpp-dev` and that's it (yay!)
 2. Extract the archive anywhere you want on your computer.
 3. Open QtCreator and open a new project by selecting the `CMakeLists.txt` file from the extracted archive.
 4. Select the **Default** build (you won't need the others). Eventually customize the build directory.
-[[https://github.com/Vinorcola/CityBuilderEngine/blob/master/assets/img/doc/yaml-cpp-windows-project-config.png|alt=Select build]]
+[[https://github.com/Vinorcola/CityBuilderEngine/blob/master/assets/doc/images/yaml-cpp-windows-project-config.png|alt=Select build]]
 5. Compile the project (*Ctrl + B*)
 6. While the build is running, copy the `include\yaml-cpp` folder from the extracted archive into the `vendor/include` directory of the **CityBuilderEngine**.
 7. Once the build is done, copy the `libyaml-cpp.a` file generated into the compile directory into the `vendor/yaml-cpp` directory (create it if not exists).
