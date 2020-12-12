@@ -4,7 +4,7 @@
 
 The **map** is the object that represente a city map. This map is rectangular. It contains a certain amount of **tiles**. Those tiles are arranged as diagonal. Each tile match a single coordinate on the map.
 
-[[https://github.com/Vinorcola/CityBuilderEngine/blob/master/assets/img/doc/map-coordinate-system.png|alt=Map Coordinate System]]
+[[https://github.com/Vinorcola/CityBuilderEngine/blob/master/assets/doc/images/map-coordinate-system.png|alt=Map Coordinate System]]
 
 As we can see above, the northest tile start at coordinates (0|0). Going south will increase the *ordinate* while going west or east will respectively decrease and increase *abscissa*.
 
