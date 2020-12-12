@@ -34,4 +34,8 @@ vendor/
         libyaml-cpp.a
 ```
 
+### Setup CityBuilderEngine
+
+When you setup the project in QtCreator, make sur you configure the working directory to be at the root of this repository. You can configure this by clicking on **Projects** > **Run** > **Execution** >> **Working directory**.
+
 There you go!
