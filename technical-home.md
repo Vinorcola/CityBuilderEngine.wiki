@@ -2,7 +2,7 @@
 
 ## Introduction
 
-CityBuilderEngine is writen in C++. It uses some C++14 features and is built on top of the Qt framework (from version 5.6). The whole application is designed as a server/client architecture.
+CityBuilderEngine is writen in C++. It uses some C++14 features and is built on top of the Qt framework (from version 5.13). The whole application is designed as a server/client architecture.
 
 The *server* part contains the game **engine**. This game engine is the heart of the game: it runs a map through time to make elements evolve within. This game engine has no consideration about graphical view or layout. It only knows about map "logic", using it's own coordinate system to locate elements.
 
